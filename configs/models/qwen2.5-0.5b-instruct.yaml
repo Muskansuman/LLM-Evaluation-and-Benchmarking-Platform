@@ -1,0 +1,5 @@
+# Requires `pip install -e .[hf]` and network access to huggingface.co.
+name: Qwen/Qwen2.5-0.5B-Instruct
+adapter: hf
+revision: "<pin-a-commit-hash-from-the-hub>"
+# adapter_path: models/qwen-sft-lora   # optional LoRA adapter from your SFT/DPO pipeline

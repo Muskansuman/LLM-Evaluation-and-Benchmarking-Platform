@@ -1,0 +1,6 @@
+{
+  "name": "local/extractive-base",
+  "kind": "extractive-base",
+  "revision": "rules-v1",
+  "note": "untrained heuristic baseline"
+}

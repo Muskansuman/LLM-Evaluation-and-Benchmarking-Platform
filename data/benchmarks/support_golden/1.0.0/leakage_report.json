@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "violations": [],
+  "per_split": {
+    "ood": {
+      "n": 200,
+      "source_overlap": 0,
+      "exact_dup": 0,
+      "near_dup": 0,
+      "source_overlap_rate": 0.0,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate": 0.0
+    },
+    "seen": {
+      "n": 460,
+      "source_overlap": 453,
+      "exact_dup": 0,
+      "near_dup": 61,
+      "source_overlap_rate": 0.9848,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate": 0.1326
+    },
+    "unseen": {
+      "n": 520,
+      "source_overlap": 0,
+      "exact_dup": 0,
+      "near_dup": 0,
+      "source_overlap_rate": 0.0,
+      "exact_dup_rate": 0.0,
+      "near_dup_rate": 0.0
+    }
+  },
+  "near_dup_threshold": 0.8,
+  "num_train": 2500
+}

@@ -1,0 +1,5 @@
+name: Qwen/Qwen2.5-0.5B-Instruct
+adapter: openai_compatible
+endpoint: http://localhost:8000/v1
+api_key_env: EVAL_API_KEY
+revision: "<pin-a-commit-hash>"

@@ -1,0 +1,23 @@
+# Template for the real-LLM demo (base / SFT / DPO Qwen checkpoints). Needs the hf extra + hub access.
+run_name: qwen-sft-eval-v1
+model:
+  name: Qwen/Qwen2.5-0.5B-Instruct
+  adapter: hf
+  revision: "<immutable-checkpoint-or-revision>"
+  # adapter_path: "<optional-lora-adapter>"
+prompt: configs/prompts/default.yaml
+generation:
+  temperature: 0.0
+  max_new_tokens: 256
+benchmark:
+  dataset: support_golden
+  version: "1.1.0"
+  splits: [seen, unseen, ood]
+metrics: [exact_match, token_f1, semantic_similarity, faithfulness]
+judge:
+  type: heuristic
+runner:
+  max_workers: 1
+  timeout_s: 120
+tracking:
+  experiment: llm-evaluation

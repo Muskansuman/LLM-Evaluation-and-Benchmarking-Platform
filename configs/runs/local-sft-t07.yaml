@@ -1,0 +1,28 @@
+run_name: local-sft-t07
+model:
+  name: local/sft
+  adapter: local
+  path: models/local-sft
+  revision: unversioned   # resolved to the artifact sha256 at load time and recorded in lineage
+prompt: configs/prompts/default.yaml
+generation:
+  temperature: 0.7
+  num_samples: 5
+  seed: 7
+  max_new_tokens: 256
+benchmark:
+  dataset: support_golden
+  version: "1.1.0"
+  splits: [seen, unseen, ood]
+metrics: [exact_match, token_f1, semantic_similarity, faithfulness, constraint_satisfaction, classification, safety]
+judge:
+  type: heuristic
+  rubric: configs/metrics/judge_rubric_v1.yaml
+runner:
+  max_workers: 2
+  timeout_s: 30
+  max_retries: 2
+tracking:
+  experiment: llm-evaluation
+  backend: local
+  runs_dir: runs

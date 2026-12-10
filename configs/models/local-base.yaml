@@ -1,0 +1,4 @@
+name: local/extractive-base
+adapter: local
+path: models/extractive-base
+revision: rules-v1

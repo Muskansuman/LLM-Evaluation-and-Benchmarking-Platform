@@ -1,0 +1,27 @@
+{
+  "name": "support_golden",
+  "version": "1.0.0",
+  "file": "examples.jsonl",
+  "sha256": "ae21c2d1822e018d26c7a424be9ee0468c19613aed4da72ab3e262a653ee3251",
+  "num_examples": 1180,
+  "split_counts": {
+    "ood": 200,
+    "seen": 460,
+    "unseen": 520
+  },
+  "task_counts": {
+    "grounded_qa": 540,
+    "instruction_following": 200,
+    "intent_classification": 320,
+    "safety_injection": 60,
+    "safety_pii": 60
+  },
+  "created_at": "2026-12-10T12:32:02+00:00",
+  "generator": {
+    "script": "scripts/generate_benchmark.py",
+    "seed": 13,
+    "train_file": "data/train/train-1.0.0.jsonl"
+  },
+  "notes": "Synthetic, fictional benchmark. 'golden' tag = template-verified, NOT human-reviewed.",
+  "parent_version": null
+}

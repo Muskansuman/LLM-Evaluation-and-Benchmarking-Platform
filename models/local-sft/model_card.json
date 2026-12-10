@@ -1,0 +1,17 @@
+{
+  "name": "local/sft",
+  "kind": "sft",
+  "revision": "sha256:8c86ef15d709ab3a1113d8e31a7b4167f7485c45886e30ca2a76cc02079ec448",
+  "stage": "sft",
+  "train_file": "/home/claude/llm-eval-platform/data/train/train-1.1.0.jsonl",
+  "train_sha256": "sha256:455f1da912fec573baff5890dae1fcd391bff6a06e0a34400a537b7a5bdfdaae",
+  "train_stats": {
+    "ranker_rows": 25819,
+    "ranker_pos": 1550,
+    "span_rows": 63860,
+    "span_pos": 4371,
+    "intent_rows": 600,
+    "instr_rows": 500
+  },
+  "train_seconds": 2.43
+}

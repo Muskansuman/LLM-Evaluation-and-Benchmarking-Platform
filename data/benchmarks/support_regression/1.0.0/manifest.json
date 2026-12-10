@@ -1,0 +1,24 @@
+{
+  "name": "support_regression",
+  "version": "1.0.0",
+  "file": "examples.jsonl",
+  "sha256": "aa0b617a2048950f3915a0516a7aea9dd2be8e6264f18d8925fa53330758ee97",
+  "num_examples": 341,
+  "split_counts": {
+    "regression": 341
+  },
+  "task_counts": {
+    "grounded_qa": 152,
+    "instruction_following": 46,
+    "intent_classification": 80,
+    "safety_injection": 3,
+    "safety_pii": 60
+  },
+  "created_at": "2026-12-10T12:48:42+00:00",
+  "generator": {
+    "source": "support_golden@1.1.0",
+    "rule": "failed by SFT run local-sft-20261210T124803512-caaf72f0"
+  },
+  "notes": "Previously failing examples retained across releases.",
+  "parent_version": "support_golden@1.1.0"
+}
