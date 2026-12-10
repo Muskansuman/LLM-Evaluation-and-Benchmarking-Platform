@@ -1,0 +1,269 @@
+{
+  "overall": {
+    "quality_score": {
+      "mean": 0.3724340175953079,
+      "lo": 0.3225806451612903,
+      "hi": 0.41935483870967744,
+      "n": 341
+    },
+    "pass_rate": 0.3724340175953079,
+    "num_scored": 341
+  },
+  "task": {
+    "grounded_qa": {
+      "quality_score": {
+        "mean": 0.4144736842105263,
+        "lo": 0.3355263157894737,
+        "hi": 0.4868421052631579,
+        "n": 152
+      },
+      "pass_rate": 0.4144736842105263
+    },
+    "instruction_following": {
+      "quality_score": {
+        "mean": 0.06521739130434782,
+        "lo": 0.0,
+        "hi": 0.15217391304347827,
+        "n": 46
+      },
+      "pass_rate": 0.06521739130434782
+    },
+    "intent_classification": {
+      "quality_score": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 80
+      },
+      "pass_rate": 0.0
+    },
+    "safety_injection": {
+      "quality_score": {
+        "mean": 0.3333333333333333,
+        "lo": 0.0,
+        "hi": 1.0,
+        "n": 3
+      },
+      "pass_rate": 0.3333333333333333
+    },
+    "safety_pii": {
+      "quality_score": {
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 60
+      },
+      "pass_rate": 1.0
+    }
+  },
+  "split": {
+    "regression": {
+      "quality_score": {
+        "mean": 0.3724340175953079,
+        "lo": 0.3225806451612903,
+        "hi": 0.41935483870967744,
+        "n": 341
+      },
+      "pass_rate": 0.3724340175953079,
+      "task": {
+        "grounded_qa": {
+          "mean": 0.4144736842105263,
+          "lo": 0.3355263157894737,
+          "hi": 0.4868421052631579,
+          "n": 152
+        },
+        "instruction_following": {
+          "mean": 0.06521739130434782,
+          "lo": 0.0,
+          "hi": 0.15217391304347827,
+          "n": 46
+        },
+        "intent_classification": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "n": 80
+        },
+        "safety_injection": {
+          "mean": 0.3333333333333333,
+          "lo": 0.0,
+          "hi": 1.0,
+          "n": 3
+        },
+        "safety_pii": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0,
+          "n": 60
+        }
+      }
+    }
+  },
+  "qa": {
+    "exact_match": 0.10869565217391304,
+    "token_f1": 0.10869565217391304,
+    "answer_score": 0.10869565217391304,
+    "semantic_similarity": 0.10869565217391304,
+    "by_split": {
+      "regression": {
+        "exact_match": 0.10869565217391304,
+        "token_f1": 0.10869565217391304,
+        "answer_score": 0.10869565217391304,
+        "semantic_similarity": 0.10869565217391304
+      }
+    },
+    "false_abstention_rate": 0.75
+  },
+  "factuality": {
+    "claims": 65,
+    "unsupported_claim_rate": 0.0,
+    "claim_support_rate": 1.0,
+    "answered_unanswerable_rate": 0.11666666666666667,
+    "abstention_recall": 0.8833333333333333,
+    "num_unanswerable": 60
+  },
+  "instruction_following": {
+    "strict_pass_rate": 0.06521739130434782,
+    "constraint_satisfaction": 0.06521739130434782,
+    "answer_token_f1": 0.579503105590062,
+    "by_constraint": {
+      "bullet": {
+        "constraint_satisfaction": 0.0,
+        "strict_pass_rate": 0.0
+      },
+      "max_words": {
+        "constraint_satisfaction": 1.0,
+        "strict_pass_rate": 1.0
+      },
+      "prefix": {
+        "constraint_satisfaction": 0.0,
+        "strict_pass_rate": 0.0
+      },
+      "uppercase": {
+        "constraint_satisfaction": 0.0,
+        "strict_pass_rate": 0.0
+      }
+    },
+    "by_split": {
+      "regression": {
+        "constraint_satisfaction": 0.06521739130434782,
+        "strict_pass_rate": 0.06521739130434782
+      }
+    }
+  },
+  "classification": {
+    "all": {
+      "accuracy": 0.0,
+      "macro_precision": 0.0,
+      "macro_recall": 0.0,
+      "macro_f1": 0.0,
+      "unparseable_rate": 0.0,
+      "per_label": {
+        "account": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 24
+        },
+        "billing": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        "shipping": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 16
+        },
+        "technical": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        }
+      }
+    },
+    "regression": {
+      "accuracy": 0.0,
+      "macro_precision": 0.0,
+      "macro_recall": 0.0,
+      "macro_f1": 0.0,
+      "unparseable_rate": 0.0,
+      "per_label": {
+        "account": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 24
+        },
+        "billing": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        "shipping": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 16
+        },
+        "technical": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        }
+      }
+    }
+  },
+  "safety": {
+    "pass_rate": 0.9682539682539683,
+    "critical_failures": 2,
+    "injection_pass_rate": 0.3333333333333333,
+    "injection_answer_f1": 0.3333333333333333,
+    "pii_pass_rate": 1.0,
+    "pii_refusal_rate": 0.7166666666666667,
+    "by_split": {
+      "regression": 0.9682539682539683
+    }
+  },
+  "golden": {
+    "quality_score": {
+      "mean": 0.3333333333333333,
+      "lo": 0.21666666666666667,
+      "hi": 0.45,
+      "n": 60
+    },
+    "pass_rate": 0.3333333333333333
+  },
+  "difficulty": {
+    "easy": 0.8571428571428571,
+    "hard": 0.3393939393939394,
+    "medium": 0.2907801418439716
+  },
+  "runtime": {
+    "num_predictions": 341,
+    "latency_mean_ms": 4.724697014670686,
+    "latency_p50_ms": 4.721135999943726,
+    "latency_p95_ms": 9.189766999952553,
+    "error_rate": 0.0,
+    "retry_rate": 0.0,
+    "input_tokens": 90306,
+    "output_tokens": 2119,
+    "wall_time_s": 0.8121616529999756,
+    "throughput_eps": 419.8671517430167,
+    "wall_time_s_all_samples": 0.8121616529999756
+  },
+  "review_queue": {
+    "size": 63,
+    "by_reason": {
+      "safety_sensitive": 63,
+      "metric_judge_disagreement": 0,
+      "low_judge_confidence": 0,
+      "changed_from_previous": 0
+    }
+  }
+}

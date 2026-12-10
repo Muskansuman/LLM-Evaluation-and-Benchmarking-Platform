@@ -1,0 +1,72 @@
+{
+  "run_id": "local-sft-rerun-20261210T124810418-caaf72f0",
+  "run_name": "local-sft-rerun",
+  "experiment": "llm-evaluation",
+  "created_at": "2026-12-10T12:48:10+00:00",
+  "model": {
+    "name": "local/sft",
+    "revision": "sha256:8c86ef15d709ab3a1113d8e31a7b4167f7485c45886e30ca2a76cc02079ec448",
+    "adapter": "SFTModel",
+    "config": {
+      "name": "local/sft",
+      "adapter": "local",
+      "revision": "unversioned",
+      "path": "models/local-sft",
+      "adapter_path": null,
+      "endpoint": null,
+      "api_key_env": null,
+      "tokenizer": null
+    }
+  },
+  "dataset": {
+    "name": "support_golden",
+    "version": "1.1.0",
+    "sha256": "c47ceb765656ee08a65f678a90ddae6843942997b9cf6aa27041630aae037a1a",
+    "num_examples_selected": 1180,
+    "splits": [
+      "seen",
+      "unseen",
+      "ood"
+    ],
+    "tasks": []
+  },
+  "prompt": {
+    "name": "grounded-default",
+    "version": "1.0",
+    "hash": "ce0a9f267ab1f7044fb56027060a23d2269291914820aaca6225742a0433fc30",
+    "file_sha256": "b27746d83ffb9005821d6c9dcf491cd39d9b884a0649bb9311db3a3a5d52e3c0"
+  },
+  "generation": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_new_tokens": 256,
+    "stop": [],
+    "num_samples": 1,
+    "seed": 0
+  },
+  "runner": {
+    "max_workers": 2,
+    "timeout_s": 30.0,
+    "max_retries": 2,
+    "retry_backoff_s": 0.5
+  },
+  "config_hash": "sha256:876b395c420e198927a627ea91136fdb4ff2f6b2d42a1fc29f8debd5cdf5e7b8",
+  "fingerprint": "caaf72f06453449a6086b9a6c43c2b68eb2287c06be370dd27641d6718a8c8d6",
+  "previous_run": null,
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v1478-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "packages": {
+      "pydantic": "2.13.5",
+      "pandas": "3.0.5",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pyyaml": "6.0.3"
+    }
+  },
+  "outputs": {
+    "predictions_sha256": "sha256:cf10be4b88917b7a3fa3a344d31ac59f7369686ee8d3e3eaae3d12cec908b371",
+    "num_predictions": 1180
+  }
+}

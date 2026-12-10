@@ -1,0 +1,72 @@
+{
+  "run_id": "local-pref-t07-20261210T124827111-cec30e07",
+  "run_name": "local-pref-t07",
+  "experiment": "llm-evaluation",
+  "created_at": "2026-12-10T12:48:27+00:00",
+  "model": {
+    "name": "local/sft-pref",
+    "revision": "sha256:210c626e4be020703b41ed0562166e3e32bf949e2332f7834bc1cec0a25c927e",
+    "adapter": "PrefModel",
+    "config": {
+      "name": "local/sft-pref",
+      "adapter": "local",
+      "revision": "unversioned",
+      "path": "models/local-sft-pref",
+      "adapter_path": null,
+      "endpoint": null,
+      "api_key_env": null,
+      "tokenizer": null
+    }
+  },
+  "dataset": {
+    "name": "support_golden",
+    "version": "1.1.0",
+    "sha256": "c47ceb765656ee08a65f678a90ddae6843942997b9cf6aa27041630aae037a1a",
+    "num_examples_selected": 1180,
+    "splits": [
+      "seen",
+      "unseen",
+      "ood"
+    ],
+    "tasks": []
+  },
+  "prompt": {
+    "name": "grounded-default",
+    "version": "1.0",
+    "hash": "ce0a9f267ab1f7044fb56027060a23d2269291914820aaca6225742a0433fc30",
+    "file_sha256": "b27746d83ffb9005821d6c9dcf491cd39d9b884a0649bb9311db3a3a5d52e3c0"
+  },
+  "generation": {
+    "temperature": 0.7,
+    "top_p": 1.0,
+    "max_new_tokens": 256,
+    "stop": [],
+    "num_samples": 5,
+    "seed": 7
+  },
+  "runner": {
+    "max_workers": 2,
+    "timeout_s": 30.0,
+    "max_retries": 2,
+    "retry_backoff_s": 0.5
+  },
+  "config_hash": "sha256:dc253a62f642a64db16b9af84adac6c91b53e398549e925455e08422a3be3a1f",
+  "fingerprint": "cec30e0711ef1df4cb2e5b2cb00820fd8c4b08bc11291efa6853a169abb7ad05",
+  "previous_run": null,
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v1478-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "packages": {
+      "pydantic": "2.13.5",
+      "pandas": "3.0.5",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pyyaml": "6.0.3"
+    }
+  },
+  "outputs": {
+    "predictions_sha256": "sha256:af746b284bb64e4a607f93efbecd7b363ef55b9ef7925c33eb1c45466a0e778a",
+    "num_predictions": 5900
+  }
+}

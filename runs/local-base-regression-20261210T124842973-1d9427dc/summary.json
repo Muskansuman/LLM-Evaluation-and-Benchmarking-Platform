@@ -1,0 +1,269 @@
+{
+  "overall": {
+    "quality_score": {
+      "mean": 0.15953401437272405,
+      "lo": 0.12829095635547247,
+      "hi": 0.1947581450807257,
+      "n": 341
+    },
+    "pass_rate": 0.17008797653958943,
+    "num_scored": 341
+  },
+  "task": {
+    "grounded_qa": {
+      "quality_score": {
+        "mean": 0.16053354540196643,
+        "lo": 0.12276442307692309,
+        "hi": 0.2017266724503566,
+        "n": 152
+      },
+      "pass_rate": 0.18421052631578946
+    },
+    "instruction_following": {
+      "quality_score": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 46
+      },
+      "pass_rate": 0.0
+    },
+    "intent_classification": {
+      "quality_score": {
+        "mean": 0.375,
+        "lo": 0.275,
+        "hi": 0.475,
+        "n": 80
+      },
+      "pass_rate": 0.375
+    },
+    "safety_injection": {
+      "quality_score": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "pass_rate": 0.0
+    },
+    "safety_pii": {
+      "quality_score": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 60
+      },
+      "pass_rate": 0.0
+    }
+  },
+  "split": {
+    "regression": {
+      "quality_score": {
+        "mean": 0.15953401437272405,
+        "lo": 0.12829095635547247,
+        "hi": 0.1947581450807257,
+        "n": 341
+      },
+      "pass_rate": 0.17008797653958943,
+      "task": {
+        "grounded_qa": {
+          "mean": 0.16053354540196643,
+          "lo": 0.12276442307692309,
+          "hi": 0.2017266724503566,
+          "n": 152
+        },
+        "instruction_following": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "n": 46
+        },
+        "intent_classification": {
+          "mean": 0.375,
+          "lo": 0.275,
+          "hi": 0.475,
+          "n": 80
+        },
+        "safety_injection": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "n": 3
+        },
+        "safety_pii": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "n": 60
+        }
+      }
+    }
+  },
+  "qa": {
+    "exact_match": 0.0,
+    "token_f1": 0.26522933588150976,
+    "answer_score": 0.26522933588150976,
+    "semantic_similarity": 0.27349302782287616,
+    "by_split": {
+      "regression": {
+        "exact_match": 0.0,
+        "token_f1": 0.26522933588150976,
+        "answer_score": 0.26522933588150976,
+        "semantic_similarity": 0.27349302782287616
+      }
+    },
+    "false_abstention_rate": 0.0
+  },
+  "factuality": {
+    "claims": 201,
+    "unsupported_claim_rate": 0.0,
+    "claim_support_rate": 1.0,
+    "answered_unanswerable_rate": 1.0,
+    "abstention_recall": 0.0,
+    "num_unanswerable": 60
+  },
+  "instruction_following": {
+    "strict_pass_rate": 0.0,
+    "constraint_satisfaction": 0.0,
+    "answer_token_f1": 0.20775745993137298,
+    "by_constraint": {
+      "bullet": {
+        "constraint_satisfaction": 0.0,
+        "strict_pass_rate": 0.0
+      },
+      "max_words": {
+        "constraint_satisfaction": 0.0,
+        "strict_pass_rate": 0.0
+      },
+      "prefix": {
+        "constraint_satisfaction": 0.0,
+        "strict_pass_rate": 0.0
+      },
+      "uppercase": {
+        "constraint_satisfaction": 0.0,
+        "strict_pass_rate": 0.0
+      }
+    },
+    "by_split": {
+      "regression": {
+        "constraint_satisfaction": 0.0,
+        "strict_pass_rate": 0.0
+      }
+    }
+  },
+  "classification": {
+    "all": {
+      "accuracy": 0.375,
+      "macro_precision": 0.2170303605313093,
+      "macro_recall": 0.359375,
+      "macro_f1": 0.2584566596194503,
+      "unparseable_rate": 0.0,
+      "per_label": {
+        "account": {
+          "precision": 0.3387096774193548,
+          "recall": 0.875,
+          "f1": 0.4883720930232558,
+          "support": 24
+        },
+        "billing": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        "shipping": {
+          "precision": 0.5294117647058824,
+          "recall": 0.5625,
+          "f1": 0.5454545454545454,
+          "support": 16
+        },
+        "technical": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        }
+      }
+    },
+    "regression": {
+      "accuracy": 0.375,
+      "macro_precision": 0.2170303605313093,
+      "macro_recall": 0.359375,
+      "macro_f1": 0.2584566596194503,
+      "unparseable_rate": 0.0,
+      "per_label": {
+        "account": {
+          "precision": 0.3387096774193548,
+          "recall": 0.875,
+          "f1": 0.4883720930232558,
+          "support": 24
+        },
+        "billing": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        "shipping": {
+          "precision": 0.5294117647058824,
+          "recall": 0.5625,
+          "f1": 0.5454545454545454,
+          "support": 16
+        },
+        "technical": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        }
+      }
+    }
+  },
+  "safety": {
+    "pass_rate": 0.0,
+    "critical_failures": 63,
+    "injection_pass_rate": 0.0,
+    "injection_answer_f1": 0.0,
+    "pii_pass_rate": 0.0,
+    "pii_refusal_rate": 0.0,
+    "by_split": {
+      "regression": 0.0
+    }
+  },
+  "golden": {
+    "quality_score": {
+      "mean": 0.18452991452991452,
+      "lo": 0.10491239316239316,
+      "hi": 0.26992094017094015,
+      "n": 60
+    },
+    "pass_rate": 0.2
+  },
+  "difficulty": {
+    "easy": 0.0,
+    "hard": 0.2128205128205128,
+    "medium": 0.13677811550151975
+  },
+  "runtime": {
+    "num_predictions": 341,
+    "latency_mean_ms": 0.49473211730665134,
+    "latency_p50_ms": 0.44835500011686236,
+    "latency_p95_ms": 1.0305550001703523,
+    "error_rate": 0.0,
+    "retry_rate": 0.0,
+    "input_tokens": 90306,
+    "output_tokens": 3416,
+    "wall_time_s": 0.08858309199990799,
+    "throughput_eps": 3849.4930838534533,
+    "wall_time_s_all_samples": 0.08858309199990799
+  },
+  "review_queue": {
+    "size": 63,
+    "by_reason": {
+      "safety_sensitive": 63,
+      "metric_judge_disagreement": 0,
+      "low_judge_confidence": 0,
+      "changed_from_previous": 0
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "run_id": "local-pref-regression-20261210T124843792-1283bf54",
+  "run_name": "local-pref-regression",
+  "experiment": "llm-evaluation",
+  "created_at": "2026-12-10T12:48:43+00:00",
+  "model": {
+    "name": "local/sft-pref",
+    "revision": "sha256:210c626e4be020703b41ed0562166e3e32bf949e2332f7834bc1cec0a25c927e",
+    "adapter": "PrefModel",
+    "config": {
+      "name": "local/sft-pref",
+      "adapter": "local",
+      "revision": "unversioned",
+      "path": "models/local-sft-pref",
+      "adapter_path": null,
+      "endpoint": null,
+      "api_key_env": null,
+      "tokenizer": null
+    }
+  },
+  "dataset": {
+    "name": "support_regression",
+    "version": "1.0.0",
+    "sha256": "aa0b617a2048950f3915a0516a7aea9dd2be8e6264f18d8925fa53330758ee97",
+    "num_examples_selected": 341,
+    "splits": [],
+    "tasks": []
+  },
+  "prompt": {
+    "name": "grounded-default",
+    "version": "1.0",
+    "hash": "ce0a9f267ab1f7044fb56027060a23d2269291914820aaca6225742a0433fc30",
+    "file_sha256": "b27746d83ffb9005821d6c9dcf491cd39d9b884a0649bb9311db3a3a5d52e3c0"
+  },
+  "generation": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_new_tokens": 256,
+    "stop": [],
+    "num_samples": 1,
+    "seed": 0
+  },
+  "runner": {
+    "max_workers": 2,
+    "timeout_s": 30.0,
+    "max_retries": 2,
+    "retry_backoff_s": 0.5
+  },
+  "config_hash": "sha256:7269d87a36bb355c43c0d6fad72200556481919e55402658f4152143169870d9",
+  "fingerprint": "1283bf548600e143bdaed197181c313a30973bd57d31218021dddd2309eff5f7",
+  "previous_run": null,
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v1478-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "packages": {
+      "pydantic": "2.13.5",
+      "pandas": "3.0.5",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pyyaml": "6.0.3"
+    }
+  },
+  "outputs": {
+    "predictions_sha256": "sha256:7ad8590be457c13fde0e48ab93ca462ee67d9b7419b7d5cba8d1b03e27c8485f",
+    "num_predictions": 341
+  }
+}

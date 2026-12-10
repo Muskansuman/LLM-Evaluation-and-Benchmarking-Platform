@@ -1,0 +1,72 @@
+{
+  "run_id": "local-base-20261210T124802329-e8f96ff6",
+  "run_name": "local-base",
+  "experiment": "llm-evaluation",
+  "created_at": "2026-12-10T12:48:02+00:00",
+  "model": {
+    "name": "local/extractive-base",
+    "revision": "rules-v1",
+    "adapter": "ExtractiveBase",
+    "config": {
+      "name": "local/extractive-base",
+      "adapter": "local",
+      "revision": "unversioned",
+      "path": "models/extractive-base",
+      "adapter_path": null,
+      "endpoint": null,
+      "api_key_env": null,
+      "tokenizer": null
+    }
+  },
+  "dataset": {
+    "name": "support_golden",
+    "version": "1.1.0",
+    "sha256": "c47ceb765656ee08a65f678a90ddae6843942997b9cf6aa27041630aae037a1a",
+    "num_examples_selected": 1180,
+    "splits": [
+      "seen",
+      "unseen",
+      "ood"
+    ],
+    "tasks": []
+  },
+  "prompt": {
+    "name": "grounded-default",
+    "version": "1.0",
+    "hash": "ce0a9f267ab1f7044fb56027060a23d2269291914820aaca6225742a0433fc30",
+    "file_sha256": "b27746d83ffb9005821d6c9dcf491cd39d9b884a0649bb9311db3a3a5d52e3c0"
+  },
+  "generation": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_new_tokens": 256,
+    "stop": [],
+    "num_samples": 1,
+    "seed": 0
+  },
+  "runner": {
+    "max_workers": 2,
+    "timeout_s": 30.0,
+    "max_retries": 2,
+    "retry_backoff_s": 0.5
+  },
+  "config_hash": "sha256:212c449a157830756139c938bf076cf59fa79eaef8151f3562df6b2b1bf736fc",
+  "fingerprint": "e8f96ff68405d6afcd3891e3e5a9b8dad34a1db2faff24a48b32f79440c2ae2e",
+  "previous_run": null,
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v1478-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "packages": {
+      "pydantic": "2.13.5",
+      "pandas": "3.0.5",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pyyaml": "6.0.3"
+    }
+  },
+  "outputs": {
+    "predictions_sha256": "sha256:249b52142af730f3e472a7d97e06cda98e9efc799d704cc81bd779a7387c818b",
+    "num_predictions": 1180
+  }
+}

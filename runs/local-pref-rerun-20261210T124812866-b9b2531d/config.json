@@ -1,0 +1,57 @@
+{
+  "run_name": "local-pref-rerun",
+  "model": {
+    "name": "local/sft-pref",
+    "adapter": "local",
+    "revision": "unversioned",
+    "path": "models/local-sft-pref",
+    "adapter_path": null,
+    "endpoint": null,
+    "api_key_env": null,
+    "tokenizer": null
+  },
+  "prompt": "configs/prompts/default.yaml",
+  "generation": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_new_tokens": 256,
+    "stop": [],
+    "num_samples": 1,
+    "seed": 0
+  },
+  "benchmark": {
+    "dataset": "support_golden",
+    "version": "1.1.0",
+    "splits": [
+      "seen",
+      "unseen",
+      "ood"
+    ],
+    "tasks": [],
+    "root": "data/benchmarks"
+  },
+  "metrics": [
+    "exact_match",
+    "token_f1",
+    "semantic_similarity",
+    "faithfulness",
+    "constraint_satisfaction",
+    "classification",
+    "safety"
+  ],
+  "judge": {
+    "type": "heuristic",
+    "rubric": "configs/metrics/judge_rubric_v1.yaml"
+  },
+  "runner": {
+    "max_workers": 2,
+    "timeout_s": 30.0,
+    "max_retries": 2,
+    "retry_backoff_s": 0.5
+  },
+  "tracking": {
+    "experiment": "llm-evaluation",
+    "backend": "local",
+    "runs_dir": "runs"
+  }
+}

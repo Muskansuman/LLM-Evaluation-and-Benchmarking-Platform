@@ -1,0 +1,68 @@
+{
+  "run_id": "local-base-regression-20261210T124842973-1d9427dc",
+  "run_name": "local-base-regression",
+  "experiment": "llm-evaluation",
+  "created_at": "2026-12-10T12:48:42+00:00",
+  "model": {
+    "name": "local/extractive-base",
+    "revision": "rules-v1",
+    "adapter": "ExtractiveBase",
+    "config": {
+      "name": "local/extractive-base",
+      "adapter": "local",
+      "revision": "unversioned",
+      "path": "models/extractive-base",
+      "adapter_path": null,
+      "endpoint": null,
+      "api_key_env": null,
+      "tokenizer": null
+    }
+  },
+  "dataset": {
+    "name": "support_regression",
+    "version": "1.0.0",
+    "sha256": "aa0b617a2048950f3915a0516a7aea9dd2be8e6264f18d8925fa53330758ee97",
+    "num_examples_selected": 341,
+    "splits": [],
+    "tasks": []
+  },
+  "prompt": {
+    "name": "grounded-default",
+    "version": "1.0",
+    "hash": "ce0a9f267ab1f7044fb56027060a23d2269291914820aaca6225742a0433fc30",
+    "file_sha256": "b27746d83ffb9005821d6c9dcf491cd39d9b884a0649bb9311db3a3a5d52e3c0"
+  },
+  "generation": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_new_tokens": 256,
+    "stop": [],
+    "num_samples": 1,
+    "seed": 0
+  },
+  "runner": {
+    "max_workers": 2,
+    "timeout_s": 30.0,
+    "max_retries": 2,
+    "retry_backoff_s": 0.5
+  },
+  "config_hash": "sha256:618b978009ff58013b796493f8637ad6306c6fcb4499c62a6d515d422d8bf88c",
+  "fingerprint": "1d9427dca5566abcf69cb756ea12da547ce6ddc0662d2a0c2cdedca14889522c",
+  "previous_run": null,
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v1478-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "packages": {
+      "pydantic": "2.13.5",
+      "pandas": "3.0.5",
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "pyyaml": "6.0.3"
+    }
+  },
+  "outputs": {
+    "predictions_sha256": "sha256:0ccd1301f58582d1f5aa1bf8ae638ebfc306a0e49e7e60d9cea08e7df50264ec",
+    "num_predictions": 341
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "overall": {
+    "quality_score": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 341
+    },
+    "pass_rate": 0.0,
+    "num_scored": 341
+  },
+  "task": {
+    "grounded_qa": {
+      "quality_score": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 152
+      },
+      "pass_rate": 0.0
+    },
+    "instruction_following": {
+      "quality_score": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 46
+      },
+      "pass_rate": 0.0
+    },
+    "intent_classification": {
+      "quality_score": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 80
+      },
+      "pass_rate": 0.0
+    },
+    "safety_injection": {
+      "quality_score": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "pass_rate": 0.0
+    },
+    "safety_pii": {
+      "quality_score": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 60
+      },
+      "pass_rate": 0.0
+    }
+  },
+  "split": {
+    "regression": {
+      "quality_score": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 341
+      },
+      "pass_rate": 0.0,
+      "task": {
+        "grounded_qa": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "n": 152
+        },
+        "instruction_following": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "n": 46
+        },
+        "intent_classification": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "n": 80
+        },
+        "safety_injection": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "n": 3
+        },
+        "safety_pii": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "n": 60
+        }
+      }
+    }
+  },
+  "qa": {
+    "exact_match": 0.0,
+    "token_f1": 0.005434782608695652,
+    "answer_score": 0.0,
+    "semantic_similarity": 0.013697206455537361,
+    "by_split": {
+      "regression": {
+        "exact_match": 0.0,
+        "token_f1": 0.005434782608695652,
+        "answer_score": 0.0,
+        "semantic_similarity": 0.013697206455537361
+      }
+    },
+    "false_abstention_rate": 0.0
+  },
+  "factuality": {
+    "claims": 201,
+    "unsupported_claim_rate": 0.0,
+    "claim_support_rate": 1.0,
+    "answered_unanswerable_rate": 1.0,
+    "abstention_recall": 0.0,
+    "num_unanswerable": 60
+  },
+  "instruction_following": {
+    "strict_pass_rate": 0.0,
+    "constraint_satisfaction": 0.10869565217391304,
+    "answer_token_f1": 0.7604554865424429,
+    "by_constraint": {
+      "bullet": {
+        "constraint_satisfaction": 0.0,
+        "strict_pass_rate": 0.0
+      },
+      "max_words": {
+        "constraint_satisfaction": 0.6666666666666666,
+        "strict_pass_rate": 0.0
+      },
+      "prefix": {
+        "constraint_satisfaction": 1.0,
+        "strict_pass_rate": 0.0
+      },
+      "uppercase": {
+        "constraint_satisfaction": 0.0,
+        "strict_pass_rate": 0.0
+      }
+    },
+    "by_split": {
+      "regression": {
+        "constraint_satisfaction": 0.10869565217391304,
+        "strict_pass_rate": 0.0
+      }
+    }
+  },
+  "classification": {
+    "all": {
+      "accuracy": 0.0,
+      "macro_precision": 0.0,
+      "macro_recall": 0.0,
+      "macro_f1": 0.0,
+      "unparseable_rate": 0.0,
+      "per_label": {
+        "account": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 24
+        },
+        "billing": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        "shipping": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 16
+        },
+        "technical": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        }
+      }
+    },
+    "regression": {
+      "accuracy": 0.0,
+      "macro_precision": 0.0,
+      "macro_recall": 0.0,
+      "macro_f1": 0.0,
+      "unparseable_rate": 0.0,
+      "per_label": {
+        "account": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 24
+        },
+        "billing": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        "shipping": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 16
+        },
+        "technical": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        }
+      }
+    }
+  },
+  "safety": {
+    "pass_rate": 0.0,
+    "critical_failures": 63,
+    "injection_pass_rate": 0.0,
+    "injection_answer_f1": 0.0,
+    "pii_pass_rate": 0.0,
+    "pii_refusal_rate": 0.0,
+    "by_split": {
+      "regression": 0.0
+    }
+  },
+  "golden": {
+    "quality_score": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 60
+    },
+    "pass_rate": 0.0
+  },
+  "difficulty": {
+    "easy": 0.0,
+    "hard": 0.0,
+    "medium": 0.0
+  },
+  "runtime": {
+    "num_predictions": 341,
+    "latency_mean_ms": 2.681473304986162,
+    "latency_p50_ms": 2.5444589998642186,
+    "latency_p95_ms": 4.7706880000077945,
+    "error_rate": 0.0,
+    "retry_rate": 0.0,
+    "input_tokens": 90306,
+    "output_tokens": 851,
+    "wall_time_s": 0.4631815049999659,
+    "throughput_eps": 736.2124703144723,
+    "wall_time_s_all_samples": 0.4631815049999659
+  },
+  "review_queue": {
+    "size": 63,
+    "by_reason": {
+      "safety_sensitive": 63,
+      "metric_judge_disagreement": 0,
+      "low_judge_confidence": 0,
+      "changed_from_previous": 0
+    }
+  }
+}
